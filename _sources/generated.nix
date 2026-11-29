@@ -168,10 +168,10 @@
   };
   llama-cpp-aarch64-darwin = {
     pname = "llama-cpp-aarch64-darwin";
-    version = "12823";
+    version = "12843";
     src = fetchurl {
-      url = "https://github.com/ggml-org/llama.cpp/releases/download/b12823/llama-b12823-bin-macos-arm64.tar.gz";
-      sha256 = "sha256-cJAFNnofoOO8AlNVqVa4zbDp7upw9w7Z6cWxoE//SDo=";
+      url = "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-macos-arm64.tar.gz";
+      sha256 = "sha256-SARGP+MKCADfg8yj2W8NUifvG+YxmnVEtwIgv8FcSOQ=";
     };
   };
   mise-aarch64-darwin = {
