@@ -40,34 +40,34 @@
   };
   chrome-for-testing-aarch64-darwin = {
     pname = "chrome-for-testing-aarch64-darwin";
-    version = "158.0.8127.91";
+    version = "158.0.8127.107";
     src = fetchurl {
-      url = "https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.91/mac-arm64/chrome-mac-arm64.zip";
-      sha256 = "sha256-aW/9dR7DDeX6uq8tSiYqP7w6su2n3zsBPL3kIOTLR6E=";
+      url = "https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/mac-arm64/chrome-mac-arm64.zip";
+      sha256 = "sha256-5Nay7RP/KI/HUAu25zmKIMFz50RX+FFMD7kwgRlS8wA=";
     };
   };
   claude-code-aarch64-darwin = {
     pname = "claude-code-aarch64-darwin";
-    version = "2.1.334";
+    version = "2.1.335";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.334/claude-darwin-arm64.tar.gz";
-      sha256 = "sha256-8+YGgL3tNuZufD+mYKn0SX0NBMPWNeWJvQZMyGWcRqo=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.335/claude-darwin-arm64.tar.gz";
+      sha256 = "sha256-nhLnPhfatZQ2fRbToDsUvsUJTzBF8JeL3GuyqGSQ168=";
     };
   };
   claude-code-aarch64-linux = {
     pname = "claude-code-aarch64-linux";
-    version = "2.1.334";
+    version = "2.1.335";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.334/claude-linux-arm64-musl.tar.gz";
-      sha256 = "sha256-7dFGnIjrOgWauA/p8XpI2zL3gdGa84fWZ+BSBHdqkd0=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.335/claude-linux-arm64-musl.tar.gz";
+      sha256 = "sha256-ZS6jqQ9MqDWUfYaJvxlgQj8DwF3HIXVk9cKmQqy/hWc=";
     };
   };
   claude-code-x86_64-linux = {
     pname = "claude-code-x86_64-linux";
-    version = "2.1.334";
+    version = "2.1.335";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.334/claude-linux-x64-musl.tar.gz";
-      sha256 = "sha256-1oyOHTKX3SUe0T49V28oyWTMmHOFZQh9UQGDm6gpaB8=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.335/claude-linux-x64-musl.tar.gz";
+      sha256 = "sha256-26xtGT/fAaylYw2k5bxFvDuvTD2FmPt+KkIYjtZmxgo=";
     };
   };
   cli-proxy-api-aarch64-darwin = {
@@ -144,26 +144,26 @@
   };
   grok-aarch64-darwin = {
     pname = "grok-aarch64-darwin";
-    version = "1.0.98";
+    version = "1.0.100";
     src = fetchurl {
-      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.98-macos-aarch64";
-      sha256 = "sha256-JPIoCreNZ5sM7gnTcUhFykZgNPio7JWwYfM7oSt8M1E=";
+      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.100-macos-aarch64";
+      sha256 = "sha256-41wwnc2lZHbriGbtHmdeF7DUYaFNkXc0OE7jaGg8pos=";
     };
   };
   grok-aarch64-linux = {
     pname = "grok-aarch64-linux";
-    version = "1.0.98";
+    version = "1.0.100";
     src = fetchurl {
-      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.98-linux-aarch64";
-      sha256 = "sha256-O4x0ohMSRXMHOHZeKhVpn1lPBn50z9QSE1IGLNSRWiA=";
+      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.100-linux-aarch64";
+      sha256 = "sha256-oj6vcEK3hYzs0BQ14I6L9f/P/8LgUyXmjiyb+hChEb0=";
     };
   };
   grok-x86_64-linux = {
     pname = "grok-x86_64-linux";
-    version = "1.0.98";
+    version = "1.0.100";
     src = fetchurl {
-      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.98-linux-x86_64";
-      sha256 = "sha256-YOmumvvg8G7RVId1k6MaJkYLa8YTdOurHsEAkmHFsKo=";
+      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.100-linux-x86_64";
+      sha256 = "sha256-DRJGIf1Ob6kmf7mYN3nAN9nfCktHsKzCNyTJyuWSTLo=";
     };
   };
   llama-cpp-aarch64-darwin = {
@@ -248,10 +248,10 @@
   };
   zed-preview-x86_64-linux = {
     pname = "zed-preview-x86_64-linux";
-    version = "1.31.0-pre";
+    version = "1.32.0-pre";
     src = fetchurl {
-      url = "https://github.com/zed-industries/zed/releases/download/v1.31.0-pre/zed-linux-x86_64.tar.gz";
-      sha256 = "sha256-7y3blmEhbHZ+usBQrv0M5qwrLk4jgg3Lfhg6FmYBEXQ=";
+      url = "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-linux-x86_64.tar.gz";
+      sha256 = "sha256-ZEo21n3Tsr7FDFx+X7Vnw1exqB+R7Fr6aZx/9SQyBGQ=";
     };
   };
 }

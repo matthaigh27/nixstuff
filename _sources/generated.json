@@ -68,11 +68,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-aW/9dR7DDeX6uq8tSiYqP7w6su2n3zsBPL3kIOTLR6E=",
+            "sha256": "sha256-5Nay7RP/KI/HUAu25zmKIMFz50RX+FFMD7kwgRlS8wA=",
             "type": "url",
-            "url": "https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.91/mac-arm64/chrome-mac-arm64.zip"
+            "url": "https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/mac-arm64/chrome-mac-arm64.zip"
         },
-        "version": "158.0.8127.91"
+        "version": "158.0.8127.107"
     },
     "claude-code-aarch64-darwin": {
         "cargoLock": null,
@@ -83,11 +83,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-8+YGgL3tNuZufD+mYKn0SX0NBMPWNeWJvQZMyGWcRqo=",
+            "sha256": "sha256-nhLnPhfatZQ2fRbToDsUvsUJTzBF8JeL3GuyqGSQ168=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.334/claude-darwin-arm64.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.335/claude-darwin-arm64.tar.gz"
         },
-        "version": "2.1.334"
+        "version": "2.1.335"
     },
     "claude-code-aarch64-linux": {
         "cargoLock": null,
@@ -98,11 +98,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-7dFGnIjrOgWauA/p8XpI2zL3gdGa84fWZ+BSBHdqkd0=",
+            "sha256": "sha256-ZS6jqQ9MqDWUfYaJvxlgQj8DwF3HIXVk9cKmQqy/hWc=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.334/claude-linux-arm64-musl.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.335/claude-linux-arm64-musl.tar.gz"
         },
-        "version": "2.1.334"
+        "version": "2.1.335"
     },
     "claude-code-x86_64-linux": {
         "cargoLock": null,
@@ -113,11 +113,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-1oyOHTKX3SUe0T49V28oyWTMmHOFZQh9UQGDm6gpaB8=",
+            "sha256": "sha256-26xtGT/fAaylYw2k5bxFvDuvTD2FmPt+KkIYjtZmxgo=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.334/claude-linux-x64-musl.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.335/claude-linux-x64-musl.tar.gz"
         },
-        "version": "2.1.334"
+        "version": "2.1.335"
     },
     "cli-proxy-api-aarch64-darwin": {
         "cargoLock": null,
@@ -263,11 +263,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-JPIoCreNZ5sM7gnTcUhFykZgNPio7JWwYfM7oSt8M1E=",
+            "sha256": "sha256-41wwnc2lZHbriGbtHmdeF7DUYaFNkXc0OE7jaGg8pos=",
             "type": "url",
-            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.98-macos-aarch64"
+            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.100-macos-aarch64"
         },
-        "version": "1.0.98"
+        "version": "1.0.100"
     },
     "grok-aarch64-linux": {
         "cargoLock": null,
@@ -278,11 +278,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-O4x0ohMSRXMHOHZeKhVpn1lPBn50z9QSE1IGLNSRWiA=",
+            "sha256": "sha256-oj6vcEK3hYzs0BQ14I6L9f/P/8LgUyXmjiyb+hChEb0=",
             "type": "url",
-            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.98-linux-aarch64"
+            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.100-linux-aarch64"
         },
-        "version": "1.0.98"
+        "version": "1.0.100"
     },
     "grok-x86_64-linux": {
         "cargoLock": null,
@@ -293,11 +293,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-YOmumvvg8G7RVId1k6MaJkYLa8YTdOurHsEAkmHFsKo=",
+            "sha256": "sha256-DRJGIf1Ob6kmf7mYN3nAN9nfCktHsKzCNyTJyuWSTLo=",
             "type": "url",
-            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.98-linux-x86_64"
+            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.100-linux-x86_64"
         },
-        "version": "1.0.98"
+        "version": "1.0.100"
     },
     "llama-cpp-aarch64-darwin": {
         "cargoLock": null,
@@ -458,10 +458,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-7y3blmEhbHZ+usBQrv0M5qwrLk4jgg3Lfhg6FmYBEXQ=",
+            "sha256": "sha256-ZEo21n3Tsr7FDFx+X7Vnw1exqB+R7Fr6aZx/9SQyBGQ=",
             "type": "url",
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0-pre/zed-linux-x86_64.tar.gz"
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-linux-x86_64.tar.gz"
         },
-        "version": "1.31.0-pre"
+        "version": "1.32.0-pre"
     }
 }
