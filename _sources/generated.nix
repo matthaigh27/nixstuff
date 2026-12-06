@@ -72,26 +72,26 @@
   };
   cli-proxy-api-aarch64-darwin = {
     pname = "cli-proxy-api-aarch64-darwin";
-    version = "8.1.15";
+    version = "8.1.16";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_darwin_aarch64.tar.gz";
-      sha256 = "sha256-iK0VY84GBF+mZpW3TP7VlwNHAmtii3wW7swOyMgSeR0=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.16/CLIProxyAPI_8.1.16_darwin_aarch64.tar.gz";
+      sha256 = "sha256-LlPMYQSl0cGcG80YgZJhcy08hZQWHSmpJgpdE8/8T6Y=";
     };
   };
   cli-proxy-api-aarch64-linux = {
     pname = "cli-proxy-api-aarch64-linux";
-    version = "8.1.15";
+    version = "8.1.16";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_linux_aarch64.tar.gz";
-      sha256 = "sha256-UioKo7ep6X615ois/rs+F7GTXXg6liJBb3iMfYs3lxs=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.16/CLIProxyAPI_8.1.16_linux_aarch64.tar.gz";
+      sha256 = "sha256-C7DaUqINR0I4r+KL+cgjJ03YePDERS5CZ/8QRZJ+xXc=";
     };
   };
   cli-proxy-api-x86_64-linux = {
     pname = "cli-proxy-api-x86_64-linux";
-    version = "8.1.15";
+    version = "8.1.16";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_linux_amd64.tar.gz";
-      sha256 = "sha256-ffaq9am7MdDdexUE74aYMkqDjftlmBGQD344yJr5QKw=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.16/CLIProxyAPI_8.1.16_linux_amd64.tar.gz";
+      sha256 = "sha256-VJp8di9U9Horkrynwsymbr4a+Poo317PD/E01ljjQd4=";
     };
   };
   codex-aarch64-darwin = {
@@ -168,10 +168,10 @@
   };
   llama-cpp-aarch64-darwin = {
     pname = "llama-cpp-aarch64-darwin";
-    version = "13002";
+    version = "13023";
     src = fetchurl {
-      url = "https://github.com/ggml-org/llama.cpp/releases/download/b13002/llama-b13002-bin-macos-arm64.tar.gz";
-      sha256 = "sha256-tb7YM2fVcLO6l/RLcsC3o6kdHRIA7m1gNigs8eT7bV0=";
+      url = "https://github.com/ggml-org/llama.cpp/releases/download/b13023/llama-b13023-bin-macos-arm64.tar.gz";
+      sha256 = "sha256-qgGFjoTLf9Mg8PmSg6zczDnnFdO0nD/DyTZJv7HtdqQ=";
     };
   };
   mise-aarch64-darwin = {
@@ -208,18 +208,18 @@
   };
   t3-aarch64-linux = {
     pname = "t3-aarch64-linux";
-    version = "0.1.13";
+    version = "0.1.14";
     src = fetchurl {
-      url = "https://github.com/pingdotgg/t3code/releases/download/v0.1.13/t3-0.1.13-linux-arm64.tar.gz";
-      sha256 = "sha256-xVPBfbBwMNAygImJQn21AivwQCfrzsIhjGn7Gl+hN38=";
+      url = "https://github.com/pingdotgg/t3code/releases/download/v0.1.14/t3-0.1.14-linux-arm64.tar.gz";
+      sha256 = "sha256-MwRAMKmGd/0J/EfrKtAe6hZsU0Fr4l/kYmnJf+J8gq8=";
     };
   };
   t3-x86_64-linux = {
     pname = "t3-x86_64-linux";
-    version = "0.1.13";
+    version = "0.1.14";
     src = fetchurl {
-      url = "https://github.com/pingdotgg/t3code/releases/download/v0.1.13/t3-0.1.13-linux-x64.tar.gz";
-      sha256 = "sha256-ZOD4RG0/YYsVfU5aCmgIqzyL8aGz5E6rMQDlVL4F5dc=";
+      url = "https://github.com/pingdotgg/t3code/releases/download/v0.1.14/t3-0.1.14-linux-x64.tar.gz";
+      sha256 = "sha256-+n2sgfxD/iOg/Kmv8d+7067hw03oCBpcMFUkYVPO0NI=";
     };
   };
   vite-plus-aarch64-darwin = {
