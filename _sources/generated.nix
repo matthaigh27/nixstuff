@@ -72,26 +72,26 @@
   };
   cli-proxy-api-aarch64-darwin = {
     pname = "cli-proxy-api-aarch64-darwin";
-    version = "8.1.16";
+    version = "8.1.17";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.16/CLIProxyAPI_8.1.16_darwin_aarch64.tar.gz";
-      sha256 = "sha256-LlPMYQSl0cGcG80YgZJhcy08hZQWHSmpJgpdE8/8T6Y=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.17/CLIProxyAPI_8.1.17_darwin_aarch64.tar.gz";
+      sha256 = "sha256-J1BVo+jp6GpNdjU0ITzsoNuB309jtSdLioVPXfOntJg=";
     };
   };
   cli-proxy-api-aarch64-linux = {
     pname = "cli-proxy-api-aarch64-linux";
-    version = "8.1.16";
+    version = "8.1.17";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.16/CLIProxyAPI_8.1.16_linux_aarch64.tar.gz";
-      sha256 = "sha256-C7DaUqINR0I4r+KL+cgjJ03YePDERS5CZ/8QRZJ+xXc=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.17/CLIProxyAPI_8.1.17_linux_aarch64.tar.gz";
+      sha256 = "sha256-u2Q/qeER6Ruv7nGdUzIE2H/lnHF2zlLvKoEfFHqCeVY=";
     };
   };
   cli-proxy-api-x86_64-linux = {
     pname = "cli-proxy-api-x86_64-linux";
-    version = "8.1.16";
+    version = "8.1.17";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.16/CLIProxyAPI_8.1.16_linux_amd64.tar.gz";
-      sha256 = "sha256-VJp8di9U9Horkrynwsymbr4a+Poo317PD/E01ljjQd4=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.17/CLIProxyAPI_8.1.17_linux_amd64.tar.gz";
+      sha256 = "sha256-Gcg1KmFrweb4O0B75yxXIARoklUUj6tShD/Yr4ap2OI=";
     };
   };
   codex-aarch64-darwin = {
@@ -168,18 +168,18 @@
   };
   llama-cpp-aarch64-darwin = {
     pname = "llama-cpp-aarch64-darwin";
-    version = "13023";
+    version = "13026";
     src = fetchurl {
-      url = "https://github.com/ggml-org/llama.cpp/releases/download/b13023/llama-b13023-bin-macos-arm64.tar.gz";
-      sha256 = "sha256-qgGFjoTLf9Mg8PmSg6zczDnnFdO0nD/DyTZJv7HtdqQ=";
+      url = "https://github.com/ggml-org/llama.cpp/releases/download/b13026/llama-b13026-bin-macos-arm64.tar.gz";
+      sha256 = "sha256-57sNI0wHkQDlBfZrnLrRZz7/PTUwGfEIgkYTG7yfyOQ=";
     };
   };
   mise-aarch64-darwin = {
     pname = "mise-aarch64-darwin";
-    version = "2026.12.3";
+    version = "2026.12.4";
     src = fetchurl {
-      url = "https://github.com/jdx/mise/releases/download/v2026.12.3/mise-v2026.12.3-macos-arm64.tar.gz";
-      sha256 = "sha256-Ez+4j1MOs6Pip2N/WlaMfqW2g8eknzkb45/Lj0s+mMc=";
+      url = "https://github.com/jdx/mise/releases/download/v2026.12.4/mise-v2026.12.4-macos-arm64.tar.gz";
+      sha256 = "sha256-0r0s6TppQZ1OfvYiFUnl2nzejMsaPXfc73UiUKkoO2Q=";
     };
   };
   pi-aarch64-darwin = {
