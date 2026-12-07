@@ -323,11 +323,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-0r0s6TppQZ1OfvYiFUnl2nzejMsaPXfc73UiUKkoO2Q=",
+            "sha256": "sha256-nO9E/p6llBpjdOGJzs/IBcABfd+HH+oTi7Dm9ljjl4o=",
             "type": "url",
-            "url": "https://github.com/jdx/mise/releases/download/v2026.12.4/mise-v2026.12.4-macos-arm64.tar.gz"
+            "url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-arm64.tar.gz"
         },
-        "version": "2026.12.4"
+        "version": "2026.12.5"
     },
     "pi-aarch64-darwin": {
         "cargoLock": null,
