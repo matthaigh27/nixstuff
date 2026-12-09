@@ -72,26 +72,26 @@
   };
   cli-proxy-api-aarch64-darwin = {
     pname = "cli-proxy-api-aarch64-darwin";
-    version = "8.1.18";
+    version = "8.1.19";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_darwin_aarch64.tar.gz";
-      sha256 = "sha256-3tu1tp5PhN/DYkqfPa/2Cxhd9+iMNYxClI/oWLDLqvs=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.19/CLIProxyAPI_8.1.19_darwin_aarch64.tar.gz";
+      sha256 = "sha256-rv9j9tuqTK9atU+J5QWOmmcM8/JfXcQel5WOYJYg7oI=";
     };
   };
   cli-proxy-api-aarch64-linux = {
     pname = "cli-proxy-api-aarch64-linux";
-    version = "8.1.18";
+    version = "8.1.19";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_linux_aarch64.tar.gz";
-      sha256 = "sha256-kXtTChQRGxon0/DiShYjaFk2vf8yQETCob0Jt9q/AwE=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.19/CLIProxyAPI_8.1.19_linux_aarch64.tar.gz";
+      sha256 = "sha256-/24tE8SWPD17irE6owV0LMBFx2U/fAIyT4/5hLQAPnw=";
     };
   };
   cli-proxy-api-x86_64-linux = {
     pname = "cli-proxy-api-x86_64-linux";
-    version = "8.1.18";
+    version = "8.1.19";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_linux_amd64.tar.gz";
-      sha256 = "sha256-Z+6YVMnOJ2RqQtmkLSdKRj1RIOSCTs9yiabts/nOfBw=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.19/CLIProxyAPI_8.1.19_linux_amd64.tar.gz";
+      sha256 = "sha256-EufNV92EOVJzrggs8+IusSq1jLNAgZJ/8f/xBeJt1UE=";
     };
   };
   codex-aarch64-darwin = {
@@ -176,10 +176,10 @@
   };
   mise-aarch64-darwin = {
     pname = "mise-aarch64-darwin";
-    version = "2026.12.5";
+    version = "2026.12.6";
     src = fetchurl {
-      url = "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-arm64.tar.gz";
-      sha256 = "sha256-nO9E/p6llBpjdOGJzs/IBcABfd+HH+oTi7Dm9ljjl4o=";
+      url = "https://github.com/jdx/mise/releases/download/v2026.12.6/mise-v2026.12.6-macos-arm64.tar.gz";
+      sha256 = "sha256-bSJ7sQWhawHUpgs8kcKp5leHZX2++zDFVptmVI0GTlE=";
     };
   };
   pi-aarch64-darwin = {
@@ -224,34 +224,34 @@
   };
   vite-plus-aarch64-darwin = {
     pname = "vite-plus-aarch64-darwin";
-    version = "1.9.0";
+    version = "1.10.0";
     src = fetchurl {
-      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.9.0/vp-aarch64-apple-darwin.tar.gz";
-      sha256 = "sha256-OJL1CVVIohomuvJcWCjgE5BagbPGnEjolhQ0pxftiXg=";
+      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.10.0/vp-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-1/W1mBoaMdlfbbICcalSt2TgKDysq99gyP9T5R3yUDE=";
     };
   };
   vite-plus-aarch64-linux = {
     pname = "vite-plus-aarch64-linux";
-    version = "1.9.0";
+    version = "1.10.0";
     src = fetchurl {
-      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.9.0/vp-aarch64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-KX4ojDZgaZBlWpZ+XQkxtYaM4wv8hr6LgwNEbVSQOC0=";
+      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.10.0/vp-aarch64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-IYP4jq7QvXXO/khHu06g6CL4FwjkGJrs85/ntc0qE8E=";
     };
   };
   vite-plus-x86_64-linux = {
     pname = "vite-plus-x86_64-linux";
-    version = "1.9.0";
+    version = "1.10.0";
     src = fetchurl {
-      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.9.0/vp-x86_64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-C42GuRbSLd9BonwQ5Kka6EizmVlCf72Ttx2O315hRbQ=";
+      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.10.0/vp-x86_64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-XAyxnSUk5lj/tySBEWEpqY45osZv8OVgBK0qm3Hfaz8=";
     };
   };
   zed-preview-x86_64-linux = {
     pname = "zed-preview-x86_64-linux";
-    version = "1.32.0-pre";
+    version = "1.33.0-pre";
     src = fetchurl {
-      url = "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-linux-x86_64.tar.gz";
-      sha256 = "sha256-ZEo21n3Tsr7FDFx+X7Vnw1exqB+R7Fr6aZx/9SQyBGQ=";
+      url = "https://github.com/zed-industries/zed/releases/download/v1.33.0-pre/zed-linux-x86_64.tar.gz";
+      sha256 = "sha256-uWZk2Ysi4okg2G0AYXqYmDUcU6bipzyXwz0/3CT2wIc=";
     };
   };
 }
