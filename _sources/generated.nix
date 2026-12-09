@@ -40,34 +40,34 @@
   };
   chrome-for-testing-aarch64-darwin = {
     pname = "chrome-for-testing-aarch64-darwin";
-    version = "158.0.8127.107";
+    version = "159.0.8154.59";
     src = fetchurl {
-      url = "https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/mac-arm64/chrome-mac-arm64.zip";
-      sha256 = "sha256-5Nay7RP/KI/HUAu25zmKIMFz50RX+FFMD7kwgRlS8wA=";
+      url = "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip";
+      sha256 = "sha256-9e5M1kHxw7CxXsP1EmiB/Aipv2GjXIS4aTechCttoLQ=";
     };
   };
   claude-code-aarch64-darwin = {
     pname = "claude-code-aarch64-darwin";
-    version = "2.1.339";
+    version = "2.1.340";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.339/claude-darwin-arm64.tar.gz";
-      sha256 = "sha256-0NF0LPU6S4tw6K44BN7zvqLSiIB7513lcNlZygeFQSY=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-darwin-arm64.tar.gz";
+      sha256 = "sha256-lv2pZP/KQRRtPjcOpVvhXnc8H0ZUWHq9YSKpvGhraiI=";
     };
   };
   claude-code-aarch64-linux = {
     pname = "claude-code-aarch64-linux";
-    version = "2.1.339";
+    version = "2.1.340";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.339/claude-linux-arm64-musl.tar.gz";
-      sha256 = "sha256-IVgxOgiUY+iTPI6FoeXe9CMe7+4nT+HxMq+IW3c3h5w=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-linux-arm64-musl.tar.gz";
+      sha256 = "sha256-oZRLp7mudy/wbUTDyL/BufidoB8W3g5iTWSNazpZtAg=";
     };
   };
   claude-code-x86_64-linux = {
     pname = "claude-code-x86_64-linux";
-    version = "2.1.339";
+    version = "2.1.340";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.339/claude-linux-x64-musl.tar.gz";
-      sha256 = "sha256-E3gCigVbfKDGPTdNT9TG/yNj9vKlrpUWIX5l2lqMP8s=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-linux-x64-musl.tar.gz";
+      sha256 = "sha256-VeiZdy193D+dcmfq9FFN0SFOZUgT7Re7NtzULf9Ahgs=";
     };
   };
   cli-proxy-api-aarch64-darwin = {
@@ -96,50 +96,50 @@
   };
   codex-aarch64-darwin = {
     pname = "codex-aarch64-darwin";
-    version = "0.174.0";
+    version = "0.175.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-aarch64-apple-darwin.tar.gz";
-      sha256 = "sha256-EprsIRovyv/HKS/KS32aQT2qh7HLViuDsx7TBYuyItA=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-JWVw+OIHjoYL8osD7dD0SU8wQjp6yH39bE6hJjsmPD0=";
     };
   };
   codex-aarch64-linux = {
     pname = "codex-aarch64-linux";
-    version = "0.174.0";
+    version = "0.175.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-aarch64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-Dp0Wctq6vn/wrNt4Em1E+u+rp0gYBefxra1vluNxJ18=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-aarch64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-wKIwmK4jXLQzbgT+hqGdwP/IG8vMB/fBzF453IjhG60=";
     };
   };
   codex-code-mode-host-aarch64-darwin = {
     pname = "codex-code-mode-host-aarch64-darwin";
-    version = "0.174.0";
+    version = "0.175.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-code-mode-host-aarch64-apple-darwin.tar.gz";
-      sha256 = "sha256-1NCcdPJ5MlFp+Iav9NDgZAohMc4j1tRzvo/J6lQJ8Fg=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-code-mode-host-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-HStROnHPp3FWhP05Aslz6wmNcIjEIGgUnFTwF9quVFM=";
     };
   };
   codex-code-mode-host-aarch64-linux = {
     pname = "codex-code-mode-host-aarch64-linux";
-    version = "0.174.0";
+    version = "0.175.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-OqA271cEvWm2qHmizWYCafs0QZQjdz+74P5JEQmyUZg=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-BPFgx/4AZ4y9MH3uIofTC/0EMnol+2vpRZZsS/oJFhE=";
     };
   };
   codex-code-mode-host-x86_64-linux = {
     pname = "codex-code-mode-host-x86_64-linux";
-    version = "0.174.0";
+    version = "0.175.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-nN0xDzb3LnyrYYVqniGCBRIjW9QZI+qx+Gz3NiPRHnQ=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-vno1DbCr3nL+ipRfiTmFK170OQ3D4SvgqqcEPyO/K8o=";
     };
   };
   codex-x86_64-linux = {
     pname = "codex-x86_64-linux";
-    version = "0.174.0";
+    version = "0.175.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-x86_64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-9yRAMgTpxCzk1PfUo94Vsdeq2yZ80N2G4fjW5tpUrKE=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-x86_64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-ntIRC08KJ5L6p+5aa+wsVsFCBEcK/73vDwPEwYQpnEI=";
     };
   };
   grok-aarch64-darwin = {
