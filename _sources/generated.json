@@ -173,11 +173,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-9rCqmlR6PlHBYBA+e8ddUHCELomG2bE0tS0l7ktwujQ=",
+            "sha256": "sha256-PkPsZb8wb/YyY5xo3aO+hWmrrkiImOWsMv0z3a8DOPE=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-aarch64-apple-darwin.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-aarch64-apple-darwin.tar.gz"
         },
-        "version": "0.177.3"
+        "version": "0.177.4"
     },
     "codex-aarch64-linux": {
         "cargoLock": null,
@@ -188,11 +188,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-iNtZaVyM+WN66ayZeOA32WnRHB2GL34mhHr0SAN0YIA=",
+            "sha256": "sha256-GRJDMipCGp1gBAUauuclhDhWa3Jqx0jZGhDGqvAb/v8=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-aarch64-unknown-linux-musl.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-aarch64-unknown-linux-musl.tar.gz"
         },
-        "version": "0.177.3"
+        "version": "0.177.4"
     },
     "codex-code-mode-host-aarch64-darwin": {
         "cargoLock": null,
@@ -203,11 +203,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-CIYG+0YofMPh7pduTsFfMcbJtuJg14I8xyvQCl90TNY=",
+            "sha256": "sha256-+e4QJAGXuX5qCbp/bQKg1OtVrsi1aFCDeyCu778Bl5U=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-code-mode-host-aarch64-apple-darwin.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-code-mode-host-aarch64-apple-darwin.tar.gz"
         },
-        "version": "0.177.3"
+        "version": "0.177.4"
     },
     "codex-code-mode-host-aarch64-linux": {
         "cargoLock": null,
@@ -218,11 +218,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-LpCtrgotSMRSe7DWamzXz32Vl+xshBQXdzcAM80BTb4=",
+            "sha256": "sha256-UTfCTENdbxsbxpYet2d0Yz6WctSuCuTfkV0CHy2sTcQ=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz"
         },
-        "version": "0.177.3"
+        "version": "0.177.4"
     },
     "codex-code-mode-host-x86_64-linux": {
         "cargoLock": null,
@@ -233,11 +233,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-86BtbLsJN5anuwXk/Vv0mDD09PfBrRNwvz1qGRMlEs4=",
+            "sha256": "sha256-zvJdfAlTbuXPdYTo+wrORcjqWJB5kZxvzcHcypqBkK4=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz"
         },
-        "version": "0.177.3"
+        "version": "0.177.4"
     },
     "codex-x86_64-linux": {
         "cargoLock": null,
@@ -248,11 +248,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-vZg/KgUlzvc2KH6G7Mx0G1GGclLuqJHswpZ61sg+GRo=",
+            "sha256": "sha256-zn+TXVfEL4XleQYtozcF6ZvR+I3RdNKr2GbbB35j0iw=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-x86_64-unknown-linux-musl.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-x86_64-unknown-linux-musl.tar.gz"
         },
-        "version": "0.177.3"
+        "version": "0.177.4"
     },
     "grok-aarch64-darwin": {
         "cargoLock": null,
@@ -263,11 +263,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Pue6JOPBuCUogtXM1OMMOw0MJFUnJm+BRHobog6ArkI=",
+            "sha256": "sha256-rFicWURyLwmXMeVObo7ROWTIeoREDvyX/npzEFwE29A=",
             "type": "url",
-            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.106-macos-aarch64"
+            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.112-macos-aarch64"
         },
-        "version": "1.0.106"
+        "version": "1.0.112"
     },
     "grok-aarch64-linux": {
         "cargoLock": null,
@@ -278,11 +278,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-I1YSpWVEVXvvjKwbQ4ShwX6BffhX5kDz+UWi2Ej97BM=",
+            "sha256": "sha256-nG309l8nmJKYJgtSvCBkBEcrK4eLgDzwlBFfusB7nSc=",
             "type": "url",
-            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.106-linux-aarch64"
+            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.112-linux-aarch64"
         },
-        "version": "1.0.106"
+        "version": "1.0.112"
     },
     "grok-x86_64-linux": {
         "cargoLock": null,
@@ -293,11 +293,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-c+bg3Lc36F6tH0Ywc/rhJmImJJPku8TfU2gEKuC/oc0=",
+            "sha256": "sha256-zq/RHjn5emCLf/RnvHgwpPIQKuXKJGVEXwMsEuIjMUU=",
             "type": "url",
-            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.106-linux-x86_64"
+            "url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.112-linux-x86_64"
         },
-        "version": "1.0.106"
+        "version": "1.0.112"
     },
     "llama-cpp-aarch64-darwin": {
         "cargoLock": null,
