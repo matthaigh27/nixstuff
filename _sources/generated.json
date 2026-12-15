@@ -68,11 +68,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-9e5M1kHxw7CxXsP1EmiB/Aipv2GjXIS4aTechCttoLQ=",
+            "sha256": "sha256-/GLsX1CeZ9o+NU+cobZWIZZRIPt6pN+n5AUhWGsYNRo=",
             "type": "url",
-            "url": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip"
+            "url": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.107/mac-arm64/chrome-mac-arm64.zip"
         },
-        "version": "159.0.8154.59"
+        "version": "159.0.8154.107"
     },
     "claude-code-aarch64-darwin": {
         "cargoLock": null,
@@ -83,11 +83,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-qt5W9OzuqhyJ6cJSOJaV2CIwCST+xX0CbGzAlsynjOo=",
+            "sha256": "sha256-WWARAKDb7eeQORzdYFNmmZ3sbiXGbuxgIXs1EsHZC/g=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-darwin-arm64.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-darwin-arm64.tar.gz"
         },
-        "version": "2.1.346"
+        "version": "2.1.348"
     },
     "claude-code-aarch64-linux": {
         "cargoLock": null,
@@ -98,11 +98,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-tfF5/y3qUaPmH8gr4hszqwWYh9eVrRTN4LsIveJxJWw=",
+            "sha256": "sha256-nGm1OuLZR7p3fL/v4uqHYj/gGYfzawpr6e0aMkBASIE=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-linux-arm64-musl.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-arm64-musl.tar.gz"
         },
-        "version": "2.1.346"
+        "version": "2.1.348"
     },
     "claude-code-x86_64-linux": {
         "cargoLock": null,
@@ -113,11 +113,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-bPtoE8PZxtXi22rv3bEuTXUTq4vixsPn7ISliSuYsY4=",
+            "sha256": "sha256-hcg/eWV9SHoILQLXK3z+haB5si0Gujq67LsollD4Ay8=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-linux-x64-musl.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-x64-musl.tar.gz"
         },
-        "version": "2.1.346"
+        "version": "2.1.348"
     },
     "cli-proxy-api-aarch64-darwin": {
         "cargoLock": null,
@@ -128,11 +128,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-IkogOY4WklrxYoV3PzNrsEv8zm9n1SxR+8tn1V1EjeQ=",
+            "sha256": "sha256-BLLw+6juYZ+2tM0jMixZDyOWMoKCaXpZnXpV6zshh00=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.25/CLIProxyAPI_8.1.25_darwin_aarch64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.27/CLIProxyAPI_8.1.27_darwin_aarch64.tar.gz"
         },
-        "version": "8.1.25"
+        "version": "8.1.27"
     },
     "cli-proxy-api-aarch64-linux": {
         "cargoLock": null,
@@ -143,11 +143,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-PetEI7DZH+xTHo8EfTS6H7C7LR4YwmPavkmQqOhf1x4=",
+            "sha256": "sha256-lXUsRJx9x9fCX/0y7Bkw5uaTuQbbVowEkgq2E07cVtk=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.25/CLIProxyAPI_8.1.25_linux_aarch64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.27/CLIProxyAPI_8.1.27_linux_aarch64.tar.gz"
         },
-        "version": "8.1.25"
+        "version": "8.1.27"
     },
     "cli-proxy-api-x86_64-linux": {
         "cargoLock": null,
@@ -158,11 +158,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-SR/+fHCmodN/ZA1324rnwSyU8CrAfI6unkbYuVf+JN4=",
+            "sha256": "sha256-6mUMA1QiWtglAulRddXHjrA8tatQE2sZawbLqj7lpUk=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.25/CLIProxyAPI_8.1.25_linux_amd64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.27/CLIProxyAPI_8.1.27_linux_amd64.tar.gz"
         },
-        "version": "8.1.25"
+        "version": "8.1.27"
     },
     "codex-aarch64-darwin": {
         "cargoLock": null,
@@ -173,11 +173,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-PkPsZb8wb/YyY5xo3aO+hWmrrkiImOWsMv0z3a8DOPE=",
+            "sha256": "sha256-oo2epitW/ToUdp8EX0MwIPZU68ciVcuZjYK1muC8u/c=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-aarch64-apple-darwin.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-aarch64-apple-darwin.tar.gz"
         },
-        "version": "0.177.4"
+        "version": "0.178.0"
     },
     "codex-aarch64-linux": {
         "cargoLock": null,
@@ -188,11 +188,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-GRJDMipCGp1gBAUauuclhDhWa3Jqx0jZGhDGqvAb/v8=",
+            "sha256": "sha256-uxLCtwz73d+aMCZ5mYCgJlfpG/KVqUoUkLVPdguGneo=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-aarch64-unknown-linux-musl.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-aarch64-unknown-linux-musl.tar.gz"
         },
-        "version": "0.177.4"
+        "version": "0.178.0"
     },
     "codex-code-mode-host-aarch64-darwin": {
         "cargoLock": null,
@@ -203,11 +203,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-+e4QJAGXuX5qCbp/bQKg1OtVrsi1aFCDeyCu778Bl5U=",
+            "sha256": "sha256-k7GQY5EPLnb2Fx/zUeAw64Dfw017RsVBluUUwVrCNnM=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-code-mode-host-aarch64-apple-darwin.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-code-mode-host-aarch64-apple-darwin.tar.gz"
         },
-        "version": "0.177.4"
+        "version": "0.178.0"
     },
     "codex-code-mode-host-aarch64-linux": {
         "cargoLock": null,
@@ -218,11 +218,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-UTfCTENdbxsbxpYet2d0Yz6WctSuCuTfkV0CHy2sTcQ=",
+            "sha256": "sha256-RNCU1Fotc2Bf9/zibGe2s4SZGUp1hePuutwvL9JuFRg=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz"
         },
-        "version": "0.177.4"
+        "version": "0.178.0"
     },
     "codex-code-mode-host-x86_64-linux": {
         "cargoLock": null,
@@ -233,11 +233,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-zvJdfAlTbuXPdYTo+wrORcjqWJB5kZxvzcHcypqBkK4=",
+            "sha256": "sha256-ZmhcNed3uwGUWHld8KGsSGXdPj58SJ/HA9RcIZgQgRI=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz"
         },
-        "version": "0.177.4"
+        "version": "0.178.0"
     },
     "codex-x86_64-linux": {
         "cargoLock": null,
@@ -248,11 +248,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-zn+TXVfEL4XleQYtozcF6ZvR+I3RdNKr2GbbB35j0iw=",
+            "sha256": "sha256-BQljD9KmXG3Zazu2/dfjkix4iZsyS+hnSPb8NTW4cF8=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-x86_64-unknown-linux-musl.tar.gz"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-x86_64-unknown-linux-musl.tar.gz"
         },
-        "version": "0.177.4"
+        "version": "0.178.0"
     },
     "grok-aarch64-darwin": {
         "cargoLock": null,
@@ -323,11 +323,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-fL0FWCgu8hRgFEteDxKksv3PK8hrlY3YH38qIebbaow=",
+            "sha256": "sha256-4KMScUOFCMLeD6IxjuEAXMDw7O/SvgKylP0Y2PHpmYY=",
             "type": "url",
-            "url": "https://github.com/jdx/mise/releases/download/v2026.12.7/mise-v2026.12.7-macos-arm64.tar.gz"
+            "url": "https://github.com/jdx/mise/releases/download/v2026.12.9/mise-v2026.12.9-macos-arm64.tar.gz"
         },
-        "version": "2026.12.7"
+        "version": "2026.12.9"
     },
     "pi-aarch64-darwin": {
         "cargoLock": null,
