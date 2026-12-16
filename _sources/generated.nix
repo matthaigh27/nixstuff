@@ -72,26 +72,26 @@
   };
   cli-proxy-api-aarch64-darwin = {
     pname = "cli-proxy-api-aarch64-darwin";
-    version = "8.1.27";
+    version = "8.1.28";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.27/CLIProxyAPI_8.1.27_darwin_aarch64.tar.gz";
-      sha256 = "sha256-BLLw+6juYZ+2tM0jMixZDyOWMoKCaXpZnXpV6zshh00=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_darwin_aarch64.tar.gz";
+      sha256 = "sha256-5JxXVlKH06PA34AkWnUVeoTXnccn4IGw0TRo+3WxikQ=";
     };
   };
   cli-proxy-api-aarch64-linux = {
     pname = "cli-proxy-api-aarch64-linux";
-    version = "8.1.27";
+    version = "8.1.28";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.27/CLIProxyAPI_8.1.27_linux_aarch64.tar.gz";
-      sha256 = "sha256-lXUsRJx9x9fCX/0y7Bkw5uaTuQbbVowEkgq2E07cVtk=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_linux_aarch64.tar.gz";
+      sha256 = "sha256-z1KP6dkqKN63XTAVGwdw13QlHDNWK/aQ5Tz0fQmZJjk=";
     };
   };
   cli-proxy-api-x86_64-linux = {
     pname = "cli-proxy-api-x86_64-linux";
-    version = "8.1.27";
+    version = "8.1.28";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.27/CLIProxyAPI_8.1.27_linux_amd64.tar.gz";
-      sha256 = "sha256-6mUMA1QiWtglAulRddXHjrA8tatQE2sZawbLqj7lpUk=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_linux_amd64.tar.gz";
+      sha256 = "sha256-Upy3N8tHDxHgOM5YSSzY7Dq2iItulyRiLk5cR5em8GA=";
     };
   };
   codex-aarch64-darwin = {
@@ -224,26 +224,26 @@
   };
   vite-plus-aarch64-darwin = {
     pname = "vite-plus-aarch64-darwin";
-    version = "1.10.0";
+    version = "1.11.0";
     src = fetchurl {
-      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.10.0/vp-aarch64-apple-darwin.tar.gz";
-      sha256 = "sha256-1/W1mBoaMdlfbbICcalSt2TgKDysq99gyP9T5R3yUDE=";
+      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.11.0/vp-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-rDj1r03GibSlDzh2FuMMHTAZagWMcPDkWOhPHIeoIis=";
     };
   };
   vite-plus-aarch64-linux = {
     pname = "vite-plus-aarch64-linux";
-    version = "1.10.0";
+    version = "1.11.0";
     src = fetchurl {
-      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.10.0/vp-aarch64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-IYP4jq7QvXXO/khHu06g6CL4FwjkGJrs85/ntc0qE8E=";
+      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.11.0/vp-aarch64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-lGmlg2IBFqoP7dgwI6Emrf8Fg76O+hlbLx116aTA2Nc=";
     };
   };
   vite-plus-x86_64-linux = {
     pname = "vite-plus-x86_64-linux";
-    version = "1.10.0";
+    version = "1.11.0";
     src = fetchurl {
-      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.10.0/vp-x86_64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-XAyxnSUk5lj/tySBEWEpqY45osZv8OVgBK0qm3Hfaz8=";
+      url = "https://github.com/voidzero-dev/vite-plus/releases/download/v1.11.0/vp-x86_64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-YFw6zyfgG3igf5JWYe0sP7jZWtwS8CAtE1coJeaRB7k=";
     };
   };
   zed-preview-x86_64-linux = {
