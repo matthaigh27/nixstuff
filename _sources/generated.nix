@@ -72,26 +72,26 @@
   };
   cli-proxy-api-aarch64-darwin = {
     pname = "cli-proxy-api-aarch64-darwin";
-    version = "8.1.28";
+    version = "8.1.29";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_darwin_aarch64.tar.gz";
-      sha256 = "sha256-5JxXVlKH06PA34AkWnUVeoTXnccn4IGw0TRo+3WxikQ=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_darwin_aarch64.tar.gz";
+      sha256 = "sha256-y4angWbPlrqPEdw1D3KffnKmbsVa8fO/D0aD2bAyuE8=";
     };
   };
   cli-proxy-api-aarch64-linux = {
     pname = "cli-proxy-api-aarch64-linux";
-    version = "8.1.28";
+    version = "8.1.29";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_linux_aarch64.tar.gz";
-      sha256 = "sha256-z1KP6dkqKN63XTAVGwdw13QlHDNWK/aQ5Tz0fQmZJjk=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_linux_aarch64.tar.gz";
+      sha256 = "sha256-KykjCDGJp1OHh4DmqlgQjlQ2o3r5OG/A5ZKW9Y/GA9k=";
     };
   };
   cli-proxy-api-x86_64-linux = {
     pname = "cli-proxy-api-x86_64-linux";
-    version = "8.1.28";
+    version = "8.1.29";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_linux_amd64.tar.gz";
-      sha256 = "sha256-Upy3N8tHDxHgOM5YSSzY7Dq2iItulyRiLk5cR5em8GA=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_linux_amd64.tar.gz";
+      sha256 = "sha256-vMbW5KRzEv+M3uLiaUGfgCEMhLiEIvU6RPZZHLcXanc=";
     };
   };
   codex-aarch64-darwin = {
@@ -176,10 +176,10 @@
   };
   mise-aarch64-darwin = {
     pname = "mise-aarch64-darwin";
-    version = "2026.12.9";
+    version = "2026.12.10";
     src = fetchurl {
-      url = "https://github.com/jdx/mise/releases/download/v2026.12.9/mise-v2026.12.9-macos-arm64.tar.gz";
-      sha256 = "sha256-4KMScUOFCMLeD6IxjuEAXMDw7O/SvgKylP0Y2PHpmYY=";
+      url = "https://github.com/jdx/mise/releases/download/v2026.12.10/mise-v2026.12.10-macos-arm64.tar.gz";
+      sha256 = "sha256-RdXkN2SiOCp+jrMjQdOLXR/XJp6zII3tlZ/fAqbAbFA=";
     };
   };
   pi-aarch64-darwin = {
