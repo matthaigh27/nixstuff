@@ -48,26 +48,26 @@
   };
   claude-code-aarch64-darwin = {
     pname = "claude-code-aarch64-darwin";
-    version = "2.1.348";
+    version = "2.1.351";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-darwin-arm64.tar.gz";
-      sha256 = "sha256-WWARAKDb7eeQORzdYFNmmZ3sbiXGbuxgIXs1EsHZC/g=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-darwin-arm64.tar.gz";
+      sha256 = "sha256-oOWd57aWzpqcCZySpFqun3ukl/4/+oOr2NGGptClsBw=";
     };
   };
   claude-code-aarch64-linux = {
     pname = "claude-code-aarch64-linux";
-    version = "2.1.348";
+    version = "2.1.351";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-arm64-musl.tar.gz";
-      sha256 = "sha256-nGm1OuLZR7p3fL/v4uqHYj/gGYfzawpr6e0aMkBASIE=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-linux-arm64-musl.tar.gz";
+      sha256 = "sha256-gKFsS2m0DWA0TfXQPeKL/dGwsyUQcpC/Zr7yWJywWks=";
     };
   };
   claude-code-x86_64-linux = {
     pname = "claude-code-x86_64-linux";
-    version = "2.1.348";
+    version = "2.1.351";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-x64-musl.tar.gz";
-      sha256 = "sha256-hcg/eWV9SHoILQLXK3z+haB5si0Gujq67LsollD4Ay8=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-linux-x64-musl.tar.gz";
+      sha256 = "sha256-iqtabqOTQi33IULYPu6UvPm10/gbOmk5CC5YByCARzI=";
     };
   };
   cli-proxy-api-aarch64-darwin = {
@@ -248,10 +248,10 @@
   };
   zed-preview-x86_64-linux = {
     pname = "zed-preview-x86_64-linux";
-    version = "1.33.0-pre";
+    version = "1.34.0-pre";
     src = fetchurl {
-      url = "https://github.com/zed-industries/zed/releases/download/v1.33.0-pre/zed-linux-x86_64.tar.gz";
-      sha256 = "sha256-uWZk2Ysi4okg2G0AYXqYmDUcU6bipzyXwz0/3CT2wIc=";
+      url = "https://github.com/zed-industries/zed/releases/download/v1.34.0-pre/zed-linux-x86_64.tar.gz";
+      sha256 = "sha256-BkcbNumfNeS9jYT3OwWwjx7KoLKlpJsV3URW0PdcjOw=";
     };
   };
 }

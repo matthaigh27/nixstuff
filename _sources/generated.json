@@ -83,11 +83,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-WWARAKDb7eeQORzdYFNmmZ3sbiXGbuxgIXs1EsHZC/g=",
+            "sha256": "sha256-oOWd57aWzpqcCZySpFqun3ukl/4/+oOr2NGGptClsBw=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-darwin-arm64.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-darwin-arm64.tar.gz"
         },
-        "version": "2.1.348"
+        "version": "2.1.351"
     },
     "claude-code-aarch64-linux": {
         "cargoLock": null,
@@ -98,11 +98,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-nGm1OuLZR7p3fL/v4uqHYj/gGYfzawpr6e0aMkBASIE=",
+            "sha256": "sha256-gKFsS2m0DWA0TfXQPeKL/dGwsyUQcpC/Zr7yWJywWks=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-arm64-musl.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-linux-arm64-musl.tar.gz"
         },
-        "version": "2.1.348"
+        "version": "2.1.351"
     },
     "claude-code-x86_64-linux": {
         "cargoLock": null,
@@ -113,11 +113,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-hcg/eWV9SHoILQLXK3z+haB5si0Gujq67LsollD4Ay8=",
+            "sha256": "sha256-iqtabqOTQi33IULYPu6UvPm10/gbOmk5CC5YByCARzI=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-x64-musl.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-linux-x64-musl.tar.gz"
         },
-        "version": "2.1.348"
+        "version": "2.1.351"
     },
     "cli-proxy-api-aarch64-darwin": {
         "cargoLock": null,
@@ -458,10 +458,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-uWZk2Ysi4okg2G0AYXqYmDUcU6bipzyXwz0/3CT2wIc=",
+            "sha256": "sha256-BkcbNumfNeS9jYT3OwWwjx7KoLKlpJsV3URW0PdcjOw=",
             "type": "url",
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0-pre/zed-linux-x86_64.tar.gz"
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.34.0-pre/zed-linux-x86_64.tar.gz"
         },
-        "version": "1.33.0-pre"
+        "version": "1.34.0-pre"
     }
 }
