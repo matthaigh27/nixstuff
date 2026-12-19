@@ -383,11 +383,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-RGY9WCyVB3Tvn7FQc0nZYQLdPnH1tyiojiCs9ntEfAQ=",
+            "sha256": "sha256-FuPyLcrQoyY9jIkIlhqwhafM38vGmr2UAPJip97w+TE=",
             "type": "url",
-            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16/t3-0.1.16-linux-arm64.tar.gz"
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/t3-0.1.17-linux-arm64.tar.gz"
         },
-        "version": "0.1.16"
+        "version": "0.1.17"
     },
     "t3-x86_64-linux": {
         "cargoLock": null,
@@ -398,11 +398,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-8bp+86ZAEmz9/9Mo4t28PWNKolEYmInxCyJCpIHUE8o=",
+            "sha256": "sha256-v09ftCfMxE2YD2eIQlL+vI809ZAqwHc0wcrCsrM/My4=",
             "type": "url",
-            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16/t3-0.1.16-linux-x64.tar.gz"
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/t3-0.1.17-linux-x64.tar.gz"
         },
-        "version": "0.1.16"
+        "version": "0.1.17"
     },
     "vite-plus-aarch64-darwin": {
         "cargoLock": null,
