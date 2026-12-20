@@ -128,11 +128,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-VrbrjBvMdNctnx47xHX914qgne/4yqARgypJU1UazIc=",
+            "sha256": "sha256-jUktOLec1ELNt4mEErEdBvtRWYWFWm9HB5WQYXKKkDg=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.32/CLIProxyAPI_8.1.32_darwin_aarch64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.33/CLIProxyAPI_8.1.33_darwin_aarch64.tar.gz"
         },
-        "version": "8.1.32"
+        "version": "8.1.33"
     },
     "cli-proxy-api-aarch64-linux": {
         "cargoLock": null,
@@ -143,11 +143,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-7HmDI8ARaI/OEDKAP9nc/6EGj5Lcp1UjIz92yF9eWNo=",
+            "sha256": "sha256-CUaLn8aZhai+6/z8OVS4kck8HeUgk7P5m0zU2g+3AXE=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.32/CLIProxyAPI_8.1.32_linux_aarch64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.33/CLIProxyAPI_8.1.33_linux_aarch64.tar.gz"
         },
-        "version": "8.1.32"
+        "version": "8.1.33"
     },
     "cli-proxy-api-x86_64-linux": {
         "cargoLock": null,
@@ -158,11 +158,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-ytCW+MLcVmFfU5HtqkRtjJeht4RTbLbz7Z8WPHxiDmo=",
+            "sha256": "sha256-qZahSJsv7qt2VW3EwY6d/BONs35UKY+05ntybSPFfio=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.32/CLIProxyAPI_8.1.32_linux_amd64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.33/CLIProxyAPI_8.1.33_linux_amd64.tar.gz"
         },
-        "version": "8.1.32"
+        "version": "8.1.33"
     },
     "codex-aarch64-darwin": {
         "cargoLock": null,
@@ -308,11 +308,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-g//sKFQCTldgF3GIECm8Btcwrm8rPea5kK2iSCNHLGQ=",
+            "sha256": "sha256-Wf3/a3QHdxu+s8/nEi/LkIGTkF/4sgRkZ6hzkcnxnUQ=",
             "type": "url",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13041/llama-b13041-bin-macos-arm64.tar.gz"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13559/llama-b13559-bin-macos-arm64.tar.gz"
         },
-        "version": "13041"
+        "version": "13559"
     },
     "mise-aarch64-darwin": {
         "cargoLock": null,

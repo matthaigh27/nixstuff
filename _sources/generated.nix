@@ -72,26 +72,26 @@
   };
   cli-proxy-api-aarch64-darwin = {
     pname = "cli-proxy-api-aarch64-darwin";
-    version = "8.1.32";
+    version = "8.1.33";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.32/CLIProxyAPI_8.1.32_darwin_aarch64.tar.gz";
-      sha256 = "sha256-VrbrjBvMdNctnx47xHX914qgne/4yqARgypJU1UazIc=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.33/CLIProxyAPI_8.1.33_darwin_aarch64.tar.gz";
+      sha256 = "sha256-jUktOLec1ELNt4mEErEdBvtRWYWFWm9HB5WQYXKKkDg=";
     };
   };
   cli-proxy-api-aarch64-linux = {
     pname = "cli-proxy-api-aarch64-linux";
-    version = "8.1.32";
+    version = "8.1.33";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.32/CLIProxyAPI_8.1.32_linux_aarch64.tar.gz";
-      sha256 = "sha256-7HmDI8ARaI/OEDKAP9nc/6EGj5Lcp1UjIz92yF9eWNo=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.33/CLIProxyAPI_8.1.33_linux_aarch64.tar.gz";
+      sha256 = "sha256-CUaLn8aZhai+6/z8OVS4kck8HeUgk7P5m0zU2g+3AXE=";
     };
   };
   cli-proxy-api-x86_64-linux = {
     pname = "cli-proxy-api-x86_64-linux";
-    version = "8.1.32";
+    version = "8.1.33";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.32/CLIProxyAPI_8.1.32_linux_amd64.tar.gz";
-      sha256 = "sha256-ytCW+MLcVmFfU5HtqkRtjJeht4RTbLbz7Z8WPHxiDmo=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.33/CLIProxyAPI_8.1.33_linux_amd64.tar.gz";
+      sha256 = "sha256-qZahSJsv7qt2VW3EwY6d/BONs35UKY+05ntybSPFfio=";
     };
   };
   codex-aarch64-darwin = {
@@ -168,10 +168,10 @@
   };
   llama-cpp-aarch64-darwin = {
     pname = "llama-cpp-aarch64-darwin";
-    version = "13041";
+    version = "13559";
     src = fetchurl {
-      url = "https://github.com/ggml-org/llama.cpp/releases/download/b13041/llama-b13041-bin-macos-arm64.tar.gz";
-      sha256 = "sha256-g//sKFQCTldgF3GIECm8Btcwrm8rPea5kK2iSCNHLGQ=";
+      url = "https://github.com/ggml-org/llama.cpp/releases/download/b13559/llama-b13559-bin-macos-arm64.tar.gz";
+      sha256 = "sha256-Wf3/a3QHdxu+s8/nEi/LkIGTkF/4sgRkZ6hzkcnxnUQ=";
     };
   };
   mise-aarch64-darwin = {
