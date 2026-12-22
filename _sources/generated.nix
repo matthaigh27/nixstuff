@@ -48,50 +48,50 @@
   };
   claude-code-aarch64-darwin = {
     pname = "claude-code-aarch64-darwin";
-    version = "2.1.353";
+    version = "2.1.354";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-darwin-arm64.tar.gz";
-      sha256 = "sha256-jiGZLz0/nD5+42l97WKcXMeUtuypBloWKlTngCDg9TQ=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-darwin-arm64.tar.gz";
+      sha256 = "sha256-eJjcyy7WBI+hsZ3ahq3hEqodOWNOyJpQEeD/bpKHBqA=";
     };
   };
   claude-code-aarch64-linux = {
     pname = "claude-code-aarch64-linux";
-    version = "2.1.353";
+    version = "2.1.354";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-linux-arm64-musl.tar.gz";
-      sha256 = "sha256-YSxK7h3ta41gdS/rglx0LuTK2wggiEpbA9jWqHUcH8Q=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-linux-arm64-musl.tar.gz";
+      sha256 = "sha256-2mZg6QSt78oVUn7/fTzNKoXnJmUERKNQu1x7Tdto0VM=";
     };
   };
   claude-code-x86_64-linux = {
     pname = "claude-code-x86_64-linux";
-    version = "2.1.353";
+    version = "2.1.354";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-linux-x64-musl.tar.gz";
-      sha256 = "sha256-VkDlQAVipPnnOVjLYAwSm74g0HZrgQ0ZMTI649p8Lyk=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-linux-x64-musl.tar.gz";
+      sha256 = "sha256-r2j9yIftc78QvrIVW0OOjyqK7v9DzhuMMHBGI+0d2Go=";
     };
   };
   cli-proxy-api-aarch64-darwin = {
     pname = "cli-proxy-api-aarch64-darwin";
-    version = "8.1.34";
+    version = "8.1.35";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.34/CLIProxyAPI_8.1.34_darwin_aarch64.tar.gz";
-      sha256 = "sha256-9NVJ8EQ+wH/ns985d5bNA0PDZ/p4FCmCDSk++qMY/es=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.35/CLIProxyAPI_8.1.35_darwin_aarch64.tar.gz";
+      sha256 = "sha256-Dl7NjDJ73CopUJuWDSBNgqwIM93vJOPgnew43LCtlnE=";
     };
   };
   cli-proxy-api-aarch64-linux = {
     pname = "cli-proxy-api-aarch64-linux";
-    version = "8.1.34";
+    version = "8.1.35";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.34/CLIProxyAPI_8.1.34_linux_aarch64.tar.gz";
-      sha256 = "sha256-791DOGuudxeeoMYxx5HFK+kUYfhrZQB4MKWPDRD4VCA=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.35/CLIProxyAPI_8.1.35_linux_aarch64.tar.gz";
+      sha256 = "sha256-BgiQ8tMBnnANbKXPo9AesfSPH5GGFPHHEmO0dhllH5A=";
     };
   };
   cli-proxy-api-x86_64-linux = {
     pname = "cli-proxy-api-x86_64-linux";
-    version = "8.1.34";
+    version = "8.1.35";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.34/CLIProxyAPI_8.1.34_linux_amd64.tar.gz";
-      sha256 = "sha256-cpvSlSvj0AGJKQJmPvERamSix19qWsRfnqbBrcCyxwQ=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.35/CLIProxyAPI_8.1.35_linux_amd64.tar.gz";
+      sha256 = "sha256-nfv6V6g3+7REpK3grIplQylFb9BL08k4AKpntID5268=";
     };
   };
   codex-aarch64-darwin = {
@@ -176,34 +176,34 @@
   };
   mise-aarch64-darwin = {
     pname = "mise-aarch64-darwin";
-    version = "2026.12.14";
+    version = "2026.12.15";
     src = fetchurl {
-      url = "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-macos-arm64.tar.gz";
-      sha256 = "sha256-V+5IuDRBtIzsq4S4gDfxFGIb76l+wLZ+ugXRCmMVVUg=";
+      url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-macos-arm64.tar.gz";
+      sha256 = "sha256-+qv5WYCnOUuXbgWcCfldM8wl6i9/iWlQ49gBA7yFIOQ=";
     };
   };
   pi-aarch64-darwin = {
     pname = "pi-aarch64-darwin";
-    version = "1.10.0";
+    version = "1.11.0";
     src = fetchurl {
-      url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-darwin-arm64.tar.gz";
-      sha256 = "sha256-9ismfD9aR7XPLFYPiDtZn1ML4XKeWjO030dp6bMrH48=";
+      url = "https://github.com/earendil-works/pi/releases/download/v1.11.0/pi-darwin-arm64.tar.gz";
+      sha256 = "sha256-RGKFg7NU6m7TZSvvyPvt/96mNwhs2EXS4Q6DR/JDZiE=";
     };
   };
   pi-aarch64-linux = {
     pname = "pi-aarch64-linux";
-    version = "1.10.0";
+    version = "1.11.0";
     src = fetchurl {
-      url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-arm64.tar.gz";
-      sha256 = "sha256-ikgbOhZ/hEKBPiJjsfYCWplICsObHQL4QbRieosqqro=";
+      url = "https://github.com/earendil-works/pi/releases/download/v1.11.0/pi-linux-arm64.tar.gz";
+      sha256 = "sha256-0T37Dqh7usK3QLeikORK7e0xSu+DdqcJywElRSgYbKk=";
     };
   };
   pi-x86_64-linux = {
     pname = "pi-x86_64-linux";
-    version = "1.10.0";
+    version = "1.11.0";
     src = fetchurl {
-      url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-x64.tar.gz";
-      sha256 = "sha256-nTq2PIj5l0t0UmsgZZL1Cy725YWKUBbRdKAjSyimvYI=";
+      url = "https://github.com/earendil-works/pi/releases/download/v1.11.0/pi-linux-x64.tar.gz";
+      sha256 = "sha256-NH4vnyoz7KCLYFh+In6pJidyvx80Rwipt/wx99K8tro=";
     };
   };
   t3-aarch64-linux = {
