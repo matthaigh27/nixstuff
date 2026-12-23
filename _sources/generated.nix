@@ -48,50 +48,50 @@
   };
   claude-code-aarch64-darwin = {
     pname = "claude-code-aarch64-darwin";
-    version = "2.1.355";
+    version = "2.1.356";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-darwin-arm64.tar.gz";
-      sha256 = "sha256-EePj0dp3Hr/OhBP5BCWk+NWxDuCrKCIkZzYu/NiZtsg=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.356/claude-darwin-arm64.tar.gz";
+      sha256 = "sha256-UDnD/N9KYEo+uoLSDC65J6jWS2C0sors1WV9izMgsvM=";
     };
   };
   claude-code-aarch64-linux = {
     pname = "claude-code-aarch64-linux";
-    version = "2.1.355";
+    version = "2.1.356";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-linux-arm64-musl.tar.gz";
-      sha256 = "sha256-MbNQdeLEmcvqGUfIomPZY7/onunp8RBS0XNzCRS0epA=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.356/claude-linux-arm64-musl.tar.gz";
+      sha256 = "sha256-d706G61orq3jvrBUgf9n6I85vS66naGS+jtYAVfvDAo=";
     };
   };
   claude-code-x86_64-linux = {
     pname = "claude-code-x86_64-linux";
-    version = "2.1.355";
+    version = "2.1.356";
     src = fetchurl {
-      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-linux-x64-musl.tar.gz";
-      sha256 = "sha256-nK48R83ReRCR5yBYIVvwYgQ63veLL87U6BR5/u5tD44=";
+      url = "https://github.com/anthropics/claude-code/releases/download/v2.1.356/claude-linux-x64-musl.tar.gz";
+      sha256 = "sha256-uZNMzC4VUQZ/9o9Yc+27vUhn1q0tYAysfHhEbtJx9cU=";
     };
   };
   cli-proxy-api-aarch64-darwin = {
     pname = "cli-proxy-api-aarch64-darwin";
-    version = "8.1.35";
+    version = "8.1.36";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.35/CLIProxyAPI_8.1.35_darwin_aarch64.tar.gz";
-      sha256 = "sha256-Dl7NjDJ73CopUJuWDSBNgqwIM93vJOPgnew43LCtlnE=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.36/CLIProxyAPI_8.1.36_darwin_aarch64.tar.gz";
+      sha256 = "sha256-t/0Dy6h5AJjPlGLfq039TDnPTfVq14TZOilnEw9gd14=";
     };
   };
   cli-proxy-api-aarch64-linux = {
     pname = "cli-proxy-api-aarch64-linux";
-    version = "8.1.35";
+    version = "8.1.36";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.35/CLIProxyAPI_8.1.35_linux_aarch64.tar.gz";
-      sha256 = "sha256-BgiQ8tMBnnANbKXPo9AesfSPH5GGFPHHEmO0dhllH5A=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.36/CLIProxyAPI_8.1.36_linux_aarch64.tar.gz";
+      sha256 = "sha256-hYr2HwR6P2OA8KNVN1R5n7U2OPGFkldBzdSx7/lU5K8=";
     };
   };
   cli-proxy-api-x86_64-linux = {
     pname = "cli-proxy-api-x86_64-linux";
-    version = "8.1.35";
+    version = "8.1.36";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.35/CLIProxyAPI_8.1.35_linux_amd64.tar.gz";
-      sha256 = "sha256-nfv6V6g3+7REpK3grIplQylFb9BL08k4AKpntID5268=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.36/CLIProxyAPI_8.1.36_linux_amd64.tar.gz";
+      sha256 = "sha256-3vX72KX5XiVDDsmPiG7nknUc3c6ZT3RpvXWHyWNxNjI=";
     };
   };
   codex-aarch64-darwin = {
