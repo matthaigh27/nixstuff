@@ -83,11 +83,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-V62mkJsDNGiNXUU5cW/5DDTMzM0EiHOxJzWh8JDDA0g=",
+            "sha256": "sha256-jhghfe4aSJDZ+sVmBymU6JC/UM4QL8G4ftc9A7m4SeM=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.357/claude-darwin-arm64.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.358/claude-darwin-arm64.tar.gz"
         },
-        "version": "2.1.357"
+        "version": "2.1.358"
     },
     "claude-code-aarch64-linux": {
         "cargoLock": null,
@@ -98,11 +98,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-y5rst+Pi6K66xZxPI9qa1dblHInfQFuM/6K9y1Eow6c=",
+            "sha256": "sha256-vZf+Oci5bvfm5ww17HhjChv85apy4WVHhWJuNFZtCZE=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.357/claude-linux-arm64-musl.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.358/claude-linux-arm64-musl.tar.gz"
         },
-        "version": "2.1.357"
+        "version": "2.1.358"
     },
     "claude-code-x86_64-linux": {
         "cargoLock": null,
@@ -113,11 +113,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-ZeUdCQSF6pnG0IZWzhT2KXIbcoEyE/HrdWKc7YJffpg=",
+            "sha256": "sha256-kRICD9gy+PxN6EAqr7QdEroLgSZqvKtz0DSfTFD75uM=",
             "type": "url",
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.357/claude-linux-x64-musl.tar.gz"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.358/claude-linux-x64-musl.tar.gz"
         },
-        "version": "2.1.357"
+        "version": "2.1.358"
     },
     "cli-proxy-api-aarch64-darwin": {
         "cargoLock": null,
@@ -128,11 +128,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-t/0Dy6h5AJjPlGLfq039TDnPTfVq14TZOilnEw9gd14=",
+            "sha256": "sha256-K3OMSa8+OR57xt1kFI4DFF+ggL1mO8l1Z9/FsarDRTc=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.36/CLIProxyAPI_8.1.36_darwin_aarch64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.37/CLIProxyAPI_8.1.37_darwin_aarch64.tar.gz"
         },
-        "version": "8.1.36"
+        "version": "8.1.37"
     },
     "cli-proxy-api-aarch64-linux": {
         "cargoLock": null,
@@ -143,11 +143,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-hYr2HwR6P2OA8KNVN1R5n7U2OPGFkldBzdSx7/lU5K8=",
+            "sha256": "sha256-1WXLlD9CC64j7Tu8KfmELJPI/BBbldUleERyCfhV6Dc=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.36/CLIProxyAPI_8.1.36_linux_aarch64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.37/CLIProxyAPI_8.1.37_linux_aarch64.tar.gz"
         },
-        "version": "8.1.36"
+        "version": "8.1.37"
     },
     "cli-proxy-api-x86_64-linux": {
         "cargoLock": null,
@@ -158,11 +158,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-3vX72KX5XiVDDsmPiG7nknUc3c6ZT3RpvXWHyWNxNjI=",
+            "sha256": "sha256-5j6JMEo746QzUazGogS2qEtUdZziIPrlPn6Z/aVUgEQ=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.36/CLIProxyAPI_8.1.36_linux_amd64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.37/CLIProxyAPI_8.1.37_linux_amd64.tar.gz"
         },
-        "version": "8.1.36"
+        "version": "8.1.37"
     },
     "codex-aarch64-darwin": {
         "cargoLock": null,
@@ -323,11 +323,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-+qv5WYCnOUuXbgWcCfldM8wl6i9/iWlQ49gBA7yFIOQ=",
+            "sha256": "sha256-PsnictPs596qEXD/2WK+pXfNXtSO4m3MG39+ghVJgks=",
             "type": "url",
-            "url": "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-macos-arm64.tar.gz"
+            "url": "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-macos-arm64.tar.gz"
         },
-        "version": "2026.12.15"
+        "version": "2026.12.16"
     },
     "pi-aarch64-darwin": {
         "cargoLock": null,
@@ -413,11 +413,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-cBOJGhrLMfu6QN2Ekx0yfYJKBxeIRIljN/OFF5GlcUo=",
+            "sha256": "sha256-oVBGww0JSCtITk+rpP5ekeq8KF4qYjUd/1WrENrZmak=",
             "type": "url",
-            "url": "https://github.com/voidzero-dev/vite-plus/releases/download/v1.11.1/vp-aarch64-apple-darwin.tar.gz"
+            "url": "https://github.com/voidzero-dev/vite-plus/releases/download/v1.12.0/vp-aarch64-apple-darwin.tar.gz"
         },
-        "version": "1.11.1"
+        "version": "1.12.0"
     },
     "vite-plus-aarch64-linux": {
         "cargoLock": null,
@@ -428,11 +428,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-a0bpvyYPtqS88UpdvDFMu821EjQqoz51kBXj3Dnanqc=",
+            "sha256": "sha256-gPRr4iQxFT4/r4TVvgrqmQEjYKvueOzwb6DDDmwnZDo=",
             "type": "url",
-            "url": "https://github.com/voidzero-dev/vite-plus/releases/download/v1.11.1/vp-aarch64-unknown-linux-musl.tar.gz"
+            "url": "https://github.com/voidzero-dev/vite-plus/releases/download/v1.12.0/vp-aarch64-unknown-linux-musl.tar.gz"
         },
-        "version": "1.11.1"
+        "version": "1.12.0"
     },
     "vite-plus-x86_64-linux": {
         "cargoLock": null,
@@ -443,11 +443,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-an33oQBqkzUWZoqeDCBSHWAuwqeeN/fgU3p6ZJPQJQo=",
+            "sha256": "sha256-rHqSL/JAQnMNAW/WqkpTPiI2RbkO8NbtUxsIGDUKM4o=",
             "type": "url",
-            "url": "https://github.com/voidzero-dev/vite-plus/releases/download/v1.11.1/vp-x86_64-unknown-linux-musl.tar.gz"
+            "url": "https://github.com/voidzero-dev/vite-plus/releases/download/v1.12.0/vp-x86_64-unknown-linux-musl.tar.gz"
         },
-        "version": "1.11.1"
+        "version": "1.12.0"
     },
     "zed-preview-x86_64-linux": {
         "cargoLock": null,
