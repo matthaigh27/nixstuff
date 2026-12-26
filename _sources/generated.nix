@@ -176,10 +176,10 @@
   };
   mise-aarch64-darwin = {
     pname = "mise-aarch64-darwin";
-    version = "2026.12.18";
+    version = "2026.12.19";
     src = fetchurl {
-      url = "https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-macos-arm64.tar.gz";
-      sha256 = "sha256-8VDHoN1K4/5FUV/DQa+6e9eDmQ5xpyMj6A23vY5IHjM=";
+      url = "https://github.com/jdx/mise/releases/download/v2026.12.19/mise-v2026.12.19-macos-arm64.tar.gz";
+      sha256 = "sha256-raLRgEJ29MS3zQzSibVJKfOFrioqVaxBPKeQN9oVW80=";
     };
   };
   pi-aarch64-darwin = {
@@ -208,18 +208,18 @@
   };
   t3-aarch64-linux = {
     pname = "t3-aarch64-linux";
-    version = "0.1.17";
+    version = "0.1.18";
     src = fetchurl {
-      url = "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/t3-0.1.17-linux-arm64.tar.gz";
-      sha256 = "sha256-FuPyLcrQoyY9jIkIlhqwhafM38vGmr2UAPJip97w+TE=";
+      url = "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/t3-0.1.18-linux-arm64.tar.gz";
+      sha256 = "sha256-LKcEN/o+WrAdsMn5eo1KjpzV93SBVSKBZTbxum7Qm7U=";
     };
   };
   t3-x86_64-linux = {
     pname = "t3-x86_64-linux";
-    version = "0.1.17";
+    version = "0.1.18";
     src = fetchurl {
-      url = "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/t3-0.1.17-linux-x64.tar.gz";
-      sha256 = "sha256-v09ftCfMxE2YD2eIQlL+vI809ZAqwHc0wcrCsrM/My4=";
+      url = "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/t3-0.1.18-linux-x64.tar.gz";
+      sha256 = "sha256-8OEXyh/ZMZphYdtDL5nbf1HvJtWeHv213TAB6rl/dbI=";
     };
   };
   vite-plus-aarch64-darwin = {
