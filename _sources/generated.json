@@ -128,11 +128,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-fjLj9mQX4GIkLf+R3OKXNhM1B6PzHjdn5YL04ARNpfo=",
+            "sha256": "sha256-+Pu3bLNVf4zU+nsHcLsycBb4JaceCszMsE4y59IICpA=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.38/CLIProxyAPI_8.1.38_darwin_aarch64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.39/CLIProxyAPI_8.1.39_darwin_aarch64.tar.gz"
         },
-        "version": "8.1.38"
+        "version": "8.1.39"
     },
     "cli-proxy-api-aarch64-linux": {
         "cargoLock": null,
@@ -143,11 +143,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-/ksCdoCUYGTgrA9wV7qhZ2Db8vY34LiNgOKeQuVwWfI=",
+            "sha256": "sha256-y/uWig8tz4zTxn8MfoKyXtvpOiRcEz/NUiiJ1Dhf9W8=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.38/CLIProxyAPI_8.1.38_linux_aarch64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.39/CLIProxyAPI_8.1.39_linux_aarch64.tar.gz"
         },
-        "version": "8.1.38"
+        "version": "8.1.39"
     },
     "cli-proxy-api-x86_64-linux": {
         "cargoLock": null,
@@ -158,11 +158,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-7Uc68uKg5vXMNjFtx8SoveY4g2ctRcSqRgU8gAa7mTo=",
+            "sha256": "sha256-AGwYiKpuH3y29K42L8c2cahYo5txZ/qe2rxQ31t0BVs=",
             "type": "url",
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.38/CLIProxyAPI_8.1.38_linux_amd64.tar.gz"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.39/CLIProxyAPI_8.1.39_linux_amd64.tar.gz"
         },
-        "version": "8.1.38"
+        "version": "8.1.39"
     },
     "codex-aarch64-darwin": {
         "cargoLock": null,
@@ -308,11 +308,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-O4RYz8QvlA/Z0TxEJnSQDyD1wUNwHhU6twZphokiW78=",
+            "sha256": "sha256-Ko4jWwibpBU/2nViS+FbQxVD4YCxgkyfjE6nzHVn1Xg=",
             "type": "url",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13729/llama-b13729-bin-macos-arm64.tar.gz"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13735/llama-b13735-bin-macos-arm64.tar.gz"
         },
-        "version": "13729"
+        "version": "13735"
     },
     "mise-aarch64-darwin": {
         "cargoLock": null,
@@ -323,11 +323,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-raLRgEJ29MS3zQzSibVJKfOFrioqVaxBPKeQN9oVW80=",
+            "sha256": "sha256-WssfEF+t96wp/W9/oiHbX9NsDk6JHQn5C3NELs83AGs=",
             "type": "url",
-            "url": "https://github.com/jdx/mise/releases/download/v2026.12.19/mise-v2026.12.19-macos-arm64.tar.gz"
+            "url": "https://github.com/jdx/mise/releases/download/v2026.12.20/mise-v2026.12.20-macos-arm64.tar.gz"
         },
-        "version": "2026.12.19"
+        "version": "2026.12.20"
     },
     "pi-aarch64-darwin": {
         "cargoLock": null,
