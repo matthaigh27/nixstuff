@@ -72,26 +72,26 @@
   };
   cli-proxy-api-aarch64-darwin = {
     pname = "cli-proxy-api-aarch64-darwin";
-    version = "8.1.39";
+    version = "8.1.40";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.39/CLIProxyAPI_8.1.39_darwin_aarch64.tar.gz";
-      sha256 = "sha256-+Pu3bLNVf4zU+nsHcLsycBb4JaceCszMsE4y59IICpA=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.40/CLIProxyAPI_8.1.40_darwin_aarch64.tar.gz";
+      sha256 = "sha256-OhMx1deNxTiOTKEKhHFX1MPxjnIfE5R2xpzGhc5fMp4=";
     };
   };
   cli-proxy-api-aarch64-linux = {
     pname = "cli-proxy-api-aarch64-linux";
-    version = "8.1.39";
+    version = "8.1.40";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.39/CLIProxyAPI_8.1.39_linux_aarch64.tar.gz";
-      sha256 = "sha256-y/uWig8tz4zTxn8MfoKyXtvpOiRcEz/NUiiJ1Dhf9W8=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.40/CLIProxyAPI_8.1.40_linux_aarch64.tar.gz";
+      sha256 = "sha256-AkODkkqW3iEkF8V4c0x7KToxCjSlhrY2CVjjETnT0Ig=";
     };
   };
   cli-proxy-api-x86_64-linux = {
     pname = "cli-proxy-api-x86_64-linux";
-    version = "8.1.39";
+    version = "8.1.40";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.39/CLIProxyAPI_8.1.39_linux_amd64.tar.gz";
-      sha256 = "sha256-AGwYiKpuH3y29K42L8c2cahYo5txZ/qe2rxQ31t0BVs=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.40/CLIProxyAPI_8.1.40_linux_amd64.tar.gz";
+      sha256 = "sha256-EvN7JfNEAShLuYxoSKlqvYF/5Uwt+G9pi4C6Dk5IXWI=";
     };
   };
   codex-aarch64-darwin = {
@@ -144,42 +144,42 @@
   };
   grok-aarch64-darwin = {
     pname = "grok-aarch64-darwin";
-    version = "1.0.116";
+    version = "1.0.122";
     src = fetchurl {
-      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.116-macos-aarch64";
-      sha256 = "sha256-+aYbsoDU+ZlQVZhv8x1/gC/Uh31l/UCC4SqYyH1uCA8=";
+      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.122-macos-aarch64";
+      sha256 = "sha256-CoGaiBjQ+hfDu6hh63M+TZKZhzCvLHhr2eYWvYUB/Tk=";
     };
   };
   grok-aarch64-linux = {
     pname = "grok-aarch64-linux";
-    version = "1.0.116";
+    version = "1.0.122";
     src = fetchurl {
-      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.116-linux-aarch64";
-      sha256 = "sha256-psotDZNXm08DUDfnkeDCB5kppMkFzmGm/gN86CY28Hw=";
+      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.122-linux-aarch64";
+      sha256 = "sha256-LFfYmOdLn7RijtaMrhl8jXv3kUFPOz5UG7CC9FQWcpY=";
     };
   };
   grok-x86_64-linux = {
     pname = "grok-x86_64-linux";
-    version = "1.0.116";
+    version = "1.0.122";
     src = fetchurl {
-      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.116-linux-x86_64";
-      sha256 = "sha256-lrfUNtdAXri02lrV/Z+XyQC41jF1aCqkHbEZpewcKcA=";
+      url = "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.122-linux-x86_64";
+      sha256 = "sha256-oTz3iSVWK/2YUX8nJnXXNfaIG0mDykCGK8id7o+eh/M=";
     };
   };
   llama-cpp-aarch64-darwin = {
     pname = "llama-cpp-aarch64-darwin";
-    version = "13747";
+    version = "13792";
     src = fetchurl {
-      url = "https://github.com/ggml-org/llama.cpp/releases/download/b13747/llama-b13747-bin-macos-arm64.tar.gz";
-      sha256 = "sha256-h0ZPSD6TaYbqcKS3wZXuHvc/apr+/NmYFo52gnUtrdk=";
+      url = "https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-macos-arm64.tar.gz";
+      sha256 = "sha256-mo6Crd9a77LwjeQmSrqn+c9GR8BFNx+G3XTF/rowq9I=";
     };
   };
   mise-aarch64-darwin = {
     pname = "mise-aarch64-darwin";
-    version = "2026.12.20";
+    version = "2026.12.21";
     src = fetchurl {
-      url = "https://github.com/jdx/mise/releases/download/v2026.12.20/mise-v2026.12.20-macos-arm64.tar.gz";
-      sha256 = "sha256-WssfEF+t96wp/W9/oiHbX9NsDk6JHQn5C3NELs83AGs=";
+      url = "https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-macos-arm64.tar.gz";
+      sha256 = "sha256-BbABnGU707FYHJZKACo8lxnIAQ1LDUeN90ZYqtnlnSw=";
     };
   };
   pi-aarch64-darwin = {
