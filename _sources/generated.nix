@@ -72,26 +72,26 @@
   };
   cli-proxy-api-aarch64-darwin = {
     pname = "cli-proxy-api-aarch64-darwin";
-    version = "8.1.40";
+    version = "8.1.41";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.40/CLIProxyAPI_8.1.40_darwin_aarch64.tar.gz";
-      sha256 = "sha256-OhMx1deNxTiOTKEKhHFX1MPxjnIfE5R2xpzGhc5fMp4=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.41/CLIProxyAPI_8.1.41_darwin_aarch64.tar.gz";
+      sha256 = "sha256-mDcY/Bwqvzlpf6FJCmV/CuUmACjDFl1vqKEabPL8yfs=";
     };
   };
   cli-proxy-api-aarch64-linux = {
     pname = "cli-proxy-api-aarch64-linux";
-    version = "8.1.40";
+    version = "8.1.41";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.40/CLIProxyAPI_8.1.40_linux_aarch64.tar.gz";
-      sha256 = "sha256-AkODkkqW3iEkF8V4c0x7KToxCjSlhrY2CVjjETnT0Ig=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.41/CLIProxyAPI_8.1.41_linux_aarch64.tar.gz";
+      sha256 = "sha256-+lasySovP5IehS2+1OMZGUHkFUj5Fq5BERCGLyWVFDI=";
     };
   };
   cli-proxy-api-x86_64-linux = {
     pname = "cli-proxy-api-x86_64-linux";
-    version = "8.1.40";
+    version = "8.1.41";
     src = fetchurl {
-      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.40/CLIProxyAPI_8.1.40_linux_amd64.tar.gz";
-      sha256 = "sha256-EvN7JfNEAShLuYxoSKlqvYF/5Uwt+G9pi4C6Dk5IXWI=";
+      url = "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.41/CLIProxyAPI_8.1.41_linux_amd64.tar.gz";
+      sha256 = "sha256-GEOTpfVJbGdFvizIck3vhR7f2j5kjpylHaM9D2NB3uE=";
     };
   };
   codex-aarch64-darwin = {
