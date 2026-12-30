@@ -308,11 +308,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-mo6Crd9a77LwjeQmSrqn+c9GR8BFNx+G3XTF/rowq9I=",
+            "sha256": "sha256-zQU6bQmJJz+VJ8lvCfneQj2r85QNep9vFXL28PgSwZI=",
             "type": "url",
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-macos-arm64.tar.gz"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13810/llama-b13810-bin-macos-arm64.tar.gz"
         },
-        "version": "13792"
+        "version": "13810"
     },
     "mise-aarch64-darwin": {
         "cargoLock": null,
