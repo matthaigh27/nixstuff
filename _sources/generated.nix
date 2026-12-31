@@ -8,26 +8,26 @@
 {
   agentgateway-aarch64-darwin = {
     pname = "agentgateway-aarch64-darwin";
-    version = "1.8.1";
+    version = "1.9.0";
     src = fetchurl {
-      url = "https://github.com/agentgateway/agentgateway/releases/download/v1.8.1/agentgateway-darwin-arm64";
-      sha256 = "sha256-kDUZWeHZ6/j3juyRXqFRAO8dkOrCy65bt2TlWrpc6UU=";
+      url = "https://github.com/agentgateway/agentgateway/releases/download/v1.9.0/agentgateway-darwin-arm64";
+      sha256 = "sha256-I7HmoHyYSrbxs90d3FH9FAg5mLnAjzbAWSJeV/RXyio=";
     };
   };
   agentgateway-aarch64-linux = {
     pname = "agentgateway-aarch64-linux";
-    version = "1.8.1";
+    version = "1.9.0";
     src = fetchurl {
-      url = "https://github.com/agentgateway/agentgateway/releases/download/v1.8.1/agentgateway-linux-arm64";
-      sha256 = "sha256-yAZVhZZHRARoZ5+TZEUDhgrCMgFuvaVzZNtXz8IsSl4=";
+      url = "https://github.com/agentgateway/agentgateway/releases/download/v1.9.0/agentgateway-linux-arm64";
+      sha256 = "sha256-fusq5c03PgGgHez/g3IZEBHOy96RNLYzJaQyRrakKoo=";
     };
   };
   agentgateway-x86_64-linux = {
     pname = "agentgateway-x86_64-linux";
-    version = "1.8.1";
+    version = "1.9.0";
     src = fetchurl {
-      url = "https://github.com/agentgateway/agentgateway/releases/download/v1.8.1/agentgateway-linux-amd64";
-      sha256 = "sha256-ae0RnXlLdy6uq4TnOEBDqFV8OzNsehmIKErWglSbsZE=";
+      url = "https://github.com/agentgateway/agentgateway/releases/download/v1.9.0/agentgateway-linux-amd64";
+      sha256 = "sha256-cRbL8AlfFC7TxhSuqA+2c4yRcJcDgoL8MLDjBlTXxyw=";
     };
   };
   buzz-desktop-aarch64-darwin = {
@@ -168,18 +168,18 @@
   };
   llama-cpp-aarch64-darwin = {
     pname = "llama-cpp-aarch64-darwin";
-    version = "13810";
+    version = "13844";
     src = fetchurl {
-      url = "https://github.com/ggml-org/llama.cpp/releases/download/b13810/llama-b13810-bin-macos-arm64.tar.gz";
-      sha256 = "sha256-zQU6bQmJJz+VJ8lvCfneQj2r85QNep9vFXL28PgSwZI=";
+      url = "https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-macos-arm64.tar.gz";
+      sha256 = "sha256-XgsOaiiyLhmoE7s6nsyAjQL5MogsJJCfsPZl+J2p868=";
     };
   };
   mise-aarch64-darwin = {
     pname = "mise-aarch64-darwin";
-    version = "2026.12.21";
+    version = "2026.12.22";
     src = fetchurl {
-      url = "https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-macos-arm64.tar.gz";
-      sha256 = "sha256-BbABnGU707FYHJZKACo8lxnIAQ1LDUeN90ZYqtnlnSw=";
+      url = "https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-macos-arm64.tar.gz";
+      sha256 = "sha256-Xwad6QB6u4MDCpBE4cXkIfxC4mCLfq1KYLdAmsNZgC0=";
     };
   };
   pi-aarch64-darwin = {
