@@ -176,10 +176,10 @@
   };
   mise-aarch64-darwin = {
     pname = "mise-aarch64-darwin";
-    version = "2026.12.23";
+    version = "2027.1.1";
     src = fetchurl {
-      url = "https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-macos-arm64.tar.gz";
-      sha256 = "sha256-XINcDz5XBQgZgatOYOtTp9/poWyStj8xCa81wQtUzK8=";
+      url = "https://github.com/jdx/mise/releases/download/v2027.1.1/mise-v2027.1.1-macos-arm64.tar.gz";
+      sha256 = "sha256-z2H1tsAf4mFpGXWc/ey05zCDeluD9Jzi/pdKwW6nLeY=";
     };
   };
   pi-aarch64-darwin = {
